@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22T09:22:08+08:00",
+  "generated_at": "2026-12-23T09:19:48+08:00",
   "timezone": "Asia/Taipei",
   "scope": "new",
   "dealers": [
@@ -9894,6 +9894,239 @@
           "Taycan": 0
         }
       }
+    },
+    {
+      "date": "2026-12-23",
+      "captured_at": "2026-12-23T09:18:39+08:00",
+      "total": 226,
+      "by_dealer": {
+        "台北保時捷中心": 15,
+        "新北保時捷中心": 79,
+        "桃園保時捷中心": 7,
+        "新竹保時捷中心": 23,
+        "台中保時捷中心": 15,
+        "台南保時捷中心": 49,
+        "高雄保時捷中心": 38
+      },
+      "by_model_line": {
+        "911": 13,
+        "718": 53,
+        "Cayenne": 69,
+        "Macan": 71,
+        "Panamera": 12,
+        "Taycan": 8
+      },
+      "by_dealer_line": {
+        "台北保時捷中心": {
+          "911": 1,
+          "718": 8,
+          "Cayenne": 0,
+          "Macan": 3,
+          "Panamera": 3,
+          "Taycan": 0
+        },
+        "新北保時捷中心": {
+          "911": 2,
+          "718": 14,
+          "Cayenne": 17,
+          "Macan": 39,
+          "Panamera": 5,
+          "Taycan": 2
+        },
+        "桃園保時捷中心": {
+          "911": 1,
+          "718": 2,
+          "Cayenne": 1,
+          "Macan": 3,
+          "Panamera": 0,
+          "Taycan": 0
+        },
+        "新竹保時捷中心": {
+          "911": 2,
+          "718": 11,
+          "Cayenne": 3,
+          "Macan": 5,
+          "Panamera": 1,
+          "Taycan": 1
+        },
+        "台中保時捷中心": {
+          "911": 1,
+          "718": 3,
+          "Cayenne": 5,
+          "Macan": 3,
+          "Panamera": 0,
+          "Taycan": 3
+        },
+        "台南保時捷中心": {
+          "911": 6,
+          "718": 12,
+          "Cayenne": 17,
+          "Macan": 11,
+          "Panamera": 1,
+          "Taycan": 2
+        },
+        "高雄保時捷中心": {
+          "911": 0,
+          "718": 3,
+          "Cayenne": 26,
+          "Macan": 7,
+          "Panamera": 2,
+          "Taycan": 0
+        }
+      },
+      "compared_to": "2026-12-22",
+      "arrived_count": 1,
+      "gone_count": 3,
+      "arrived_by_dealer": {
+        "台北保時捷中心": 0,
+        "新北保時捷中心": 0,
+        "桃園保時捷中心": 0,
+        "新竹保時捷中心": 0,
+        "台中保時捷中心": 1,
+        "台南保時捷中心": 0,
+        "高雄保時捷中心": 0
+      },
+      "arrived_by_model_line": {
+        "911": 0,
+        "718": 0,
+        "Cayenne": 1,
+        "Macan": 0,
+        "Panamera": 0,
+        "Taycan": 0
+      },
+      "arrived_by_dealer_line": {
+        "台北保時捷中心": {
+          "911": 0,
+          "718": 0,
+          "Cayenne": 0,
+          "Macan": 0,
+          "Panamera": 0,
+          "Taycan": 0
+        },
+        "新北保時捷中心": {
+          "911": 0,
+          "718": 0,
+          "Cayenne": 0,
+          "Macan": 0,
+          "Panamera": 0,
+          "Taycan": 0
+        },
+        "桃園保時捷中心": {
+          "911": 0,
+          "718": 0,
+          "Cayenne": 0,
+          "Macan": 0,
+          "Panamera": 0,
+          "Taycan": 0
+        },
+        "新竹保時捷中心": {
+          "911": 0,
+          "718": 0,
+          "Cayenne": 0,
+          "Macan": 0,
+          "Panamera": 0,
+          "Taycan": 0
+        },
+        "台中保時捷中心": {
+          "911": 0,
+          "718": 0,
+          "Cayenne": 1,
+          "Macan": 0,
+          "Panamera": 0,
+          "Taycan": 0
+        },
+        "台南保時捷中心": {
+          "911": 0,
+          "718": 0,
+          "Cayenne": 0,
+          "Macan": 0,
+          "Panamera": 0,
+          "Taycan": 0
+        },
+        "高雄保時捷中心": {
+          "911": 0,
+          "718": 0,
+          "Cayenne": 0,
+          "Macan": 0,
+          "Panamera": 0,
+          "Taycan": 0
+        }
+      },
+      "gone_by_dealer": {
+        "台北保時捷中心": 1,
+        "新北保時捷中心": 0,
+        "桃園保時捷中心": 0,
+        "新竹保時捷中心": 0,
+        "台中保時捷中心": 1,
+        "台南保時捷中心": 0,
+        "高雄保時捷中心": 1
+      },
+      "gone_by_model_line": {
+        "911": 0,
+        "718": 0,
+        "Cayenne": 2,
+        "Macan": 1,
+        "Panamera": 0,
+        "Taycan": 0
+      },
+      "gone_by_dealer_line": {
+        "台北保時捷中心": {
+          "911": 0,
+          "718": 0,
+          "Cayenne": 1,
+          "Macan": 0,
+          "Panamera": 0,
+          "Taycan": 0
+        },
+        "新北保時捷中心": {
+          "911": 0,
+          "718": 0,
+          "Cayenne": 0,
+          "Macan": 0,
+          "Panamera": 0,
+          "Taycan": 0
+        },
+        "桃園保時捷中心": {
+          "911": 0,
+          "718": 0,
+          "Cayenne": 0,
+          "Macan": 0,
+          "Panamera": 0,
+          "Taycan": 0
+        },
+        "新竹保時捷中心": {
+          "911": 0,
+          "718": 0,
+          "Cayenne": 0,
+          "Macan": 0,
+          "Panamera": 0,
+          "Taycan": 0
+        },
+        "台中保時捷中心": {
+          "911": 0,
+          "718": 0,
+          "Cayenne": 1,
+          "Macan": 0,
+          "Panamera": 0,
+          "Taycan": 0
+        },
+        "台南保時捷中心": {
+          "911": 0,
+          "718": 0,
+          "Cayenne": 0,
+          "Macan": 0,
+          "Panamera": 0,
+          "Taycan": 0
+        },
+        "高雄保時捷中心": {
+          "911": 0,
+          "718": 0,
+          "Cayenne": 0,
+          "Macan": 1,
+          "Panamera": 0,
+          "Taycan": 0
+        }
+      }
     }
   ],
   "indicators": {
@@ -9901,11 +10134,11 @@
       5,
       20
     ],
-    "history_days": 43,
-    "stock_days": 43,
-    "flow_days": 42,
+    "history_days": 44,
+    "stock_days": 44,
+    "flow_days": 43,
     "history_start": "2026-11-10",
-    "history_end": "2026-12-22",
+    "history_end": "2026-12-23",
     "threshold_stock": 0.01,
     "threshold_flow": 0.1,
     "min_abs_stock": 1,
@@ -9913,16 +10146,16 @@
     "note": "5日、20日平均只使用實際已有的每日資料，不會回補或推估缺日。視窗未滿期時，以目前天數計算並標示，例如「20日（目前僅7天資料）」。進車／下架平均不含沒有前日可比的第一天。庫存較均線差距未滿 1 台或未滿 1%、進車／下架差距未滿 10% 時標示為持平。下架（銷售以下架計）高於均線為升溫、低於為降溫；進車減少為供給緊縮（偏多），增加為供給增加（偏空）；庫存減少為庫存減少（偏多），增加為庫存增加（偏空）。五日或二十日平均未滿 3 台時，不顯示百分比與升溫／偏多等動向，改列台數並標示「樣本太少」（量少，僅供參考）。下架暫定為銷售（以下架計）。",
     "total": {
       "inventory": {
-        "today": 228,
+        "today": 226,
         "change": -2,
         "ma5": {
-          "value": 229.4,
+          "value": 228.8,
           "n": 5,
           "complete": true,
           "label": "5日"
         },
         "ma20": {
-          "value": 227.8,
+          "value": 228.2,
           "n": 20,
           "complete": true,
           "label": "20日"
@@ -9930,17 +10163,17 @@
         "thin_short": false,
         "thin_medium": false,
         "thin_note": null,
-        "short_display": "今日 228 台 vs 5日均 229.4 台",
-        "medium_display": "5日均 229.4 台 vs 20日均 227.8 台",
-        "vs_ma5": "持平",
+        "short_display": "今日 226 台 vs 5日均 228.8 台",
+        "medium_display": "5日均 228.8 台 vs 20日均 228.2 台",
+        "vs_ma5": "庫存減少（偏多）",
         "ma5_vs_ma20": "持平",
-        "trend": "持平"
+        "trend": "庫存減少（偏多）"
       },
       "arrived": {
-        "today": 0,
+        "today": 1,
         "change": null,
         "ma5": {
-          "value": 0.2,
+          "value": 0.4,
           "n": 5,
           "complete": true,
           "label": "5日"
@@ -9954,23 +10187,23 @@
         "thin_short": true,
         "thin_medium": true,
         "thin_note": "量少，僅供參考",
-        "short_display": "今日 0 台 vs 5日均 0.2 台",
-        "medium_display": "5日均 0.2 台 vs 20日均 1.7 台",
+        "short_display": "今日 1 台 vs 5日均 0.4 台",
+        "medium_display": "5日均 0.4 台 vs 20日均 1.7 台",
         "vs_ma5": "樣本太少",
         "ma5_vs_ma20": "樣本太少",
         "trend": "樣本太少"
       },
       "gone": {
-        "today": 2,
+        "today": 3,
         "change": null,
         "ma5": {
-          "value": 0.4,
+          "value": 1.0,
           "n": 5,
           "complete": true,
           "label": "5日"
         },
         "ma20": {
-          "value": 1.2,
+          "value": 1.3,
           "n": 20,
           "complete": true,
           "label": "20日"
@@ -9978,8 +10211,8 @@
         "thin_short": true,
         "thin_medium": true,
         "thin_note": "量少，僅供參考",
-        "short_display": "今日 2 台 vs 5日均 0.4 台",
-        "medium_display": "5日均 0.4 台 vs 20日均 1.2 台",
+        "short_display": "今日 3 台 vs 5日均 1 台",
+        "medium_display": "5日均 1 台 vs 20日均 1.3 台",
         "vs_ma5": "樣本太少",
         "ma5_vs_ma20": "樣本太少",
         "trend": "樣本太少"
@@ -10073,7 +10306,7 @@
             "label": "5日"
           },
           "ma20": {
-            "value": 54.2,
+            "value": 54.1,
             "n": 20,
             "complete": true,
             "label": "20日"
@@ -10082,7 +10315,7 @@
           "thin_medium": false,
           "thin_note": null,
           "short_display": "今日 53 台 vs 5日均 53 台",
-          "medium_display": "5日均 53 台 vs 20日均 54.2 台",
+          "medium_display": "5日均 53 台 vs 20日均 54.1 台",
           "vs_ma5": "持平",
           "ma5_vs_ma20": "庫存減少（偏多）",
           "trend": "庫存減少（偏多）"
@@ -10139,16 +10372,16 @@
       {
         "line": "Cayenne",
         "inventory": {
-          "today": 70,
-          "change": -2,
+          "today": 69,
+          "change": -1,
           "ma5": {
-            "value": 71.4,
+            "value": 71.0,
             "n": 5,
             "complete": true,
             "label": "5日"
           },
           "ma20": {
-            "value": 66.5,
+            "value": 67.3,
             "n": 20,
             "complete": true,
             "label": "20日"
@@ -10156,17 +10389,17 @@
           "thin_short": false,
           "thin_medium": false,
           "thin_note": null,
-          "short_display": "今日 70 台 vs 5日均 71.4 台",
-          "medium_display": "5日均 71.4 台 vs 20日均 66.5 台",
+          "short_display": "今日 69 台 vs 5日均 71 台",
+          "medium_display": "5日均 71 台 vs 20日均 67.3 台",
           "vs_ma5": "庫存減少（偏多）",
           "ma5_vs_ma20": "庫存增加（偏空）",
           "trend": "短多長空"
         },
         "arrived": {
-          "today": 0,
+          "today": 1,
           "change": null,
           "ma5": {
-            "value": 0.2,
+            "value": 0.4,
             "n": 5,
             "complete": true,
             "label": "5日"
@@ -10180,8 +10413,8 @@
           "thin_short": true,
           "thin_medium": true,
           "thin_note": "量少，僅供參考",
-          "short_display": "今日 0 台 vs 5日均 0.2 台",
-          "medium_display": "5日均 0.2 台 vs 20日均 1.4 台",
+          "short_display": "今日 1 台 vs 5日均 0.4 台",
+          "medium_display": "5日均 0.4 台 vs 20日均 1.4 台",
           "vs_ma5": "樣本太少",
           "ma5_vs_ma20": "樣本太少",
           "trend": "樣本太少"
@@ -10190,13 +10423,13 @@
           "today": 2,
           "change": null,
           "ma5": {
-            "value": 0.4,
+            "value": 0.8,
             "n": 5,
             "complete": true,
             "label": "5日"
           },
           "ma20": {
-            "value": 0.6,
+            "value": 0.7,
             "n": 20,
             "complete": true,
             "label": "20日"
@@ -10204,8 +10437,8 @@
           "thin_short": true,
           "thin_medium": true,
           "thin_note": "量少，僅供參考",
-          "short_display": "今日 2 台 vs 5日均 0.4 台",
-          "medium_display": "5日均 0.4 台 vs 20日均 0.6 台",
+          "short_display": "今日 2 台 vs 5日均 0.8 台",
+          "medium_display": "5日均 0.8 台 vs 20日均 0.7 台",
           "vs_ma5": "樣本太少",
           "ma5_vs_ma20": "樣本太少",
           "trend": "樣本太少"
@@ -10214,16 +10447,16 @@
       {
         "line": "Macan",
         "inventory": {
-          "today": 72,
-          "change": 0,
+          "today": 71,
+          "change": -1,
           "ma5": {
-            "value": 72.0,
+            "value": 71.8,
             "n": 5,
             "complete": true,
             "label": "5日"
           },
           "ma20": {
-            "value": 73.2,
+            "value": 73.1,
             "n": 20,
             "complete": true,
             "label": "20日"
@@ -10231,8 +10464,8 @@
           "thin_short": false,
           "thin_medium": false,
           "thin_note": null,
-          "short_display": "今日 72 台 vs 5日均 72 台",
-          "medium_display": "5日均 72 台 vs 20日均 73.2 台",
+          "short_display": "今日 71 台 vs 5日均 71.8 台",
+          "medium_display": "5日均 71.8 台 vs 20日均 73.1 台",
           "vs_ma5": "持平",
           "ma5_vs_ma20": "庫存減少（偏多）",
           "trend": "庫存減少（偏多）"
@@ -10262,10 +10495,10 @@
           "trend": "樣本太少"
         },
         "gone": {
-          "today": 0,
+          "today": 1,
           "change": null,
           "ma5": {
-            "value": 0.0,
+            "value": 0.2,
             "n": 5,
             "complete": true,
             "label": "5日"
@@ -10279,8 +10512,8 @@
           "thin_short": true,
           "thin_medium": true,
           "thin_note": "量少，僅供參考",
-          "short_display": "今日 0 台 vs 5日均 0 台",
-          "medium_display": "5日均 0 台 vs 20日均 0.2 台",
+          "short_display": "今日 1 台 vs 5日均 0.2 台",
+          "medium_display": "5日均 0.2 台 vs 20日均 0.2 台",
           "vs_ma5": "樣本太少",
           "ma5_vs_ma20": "樣本太少",
           "trend": "樣本太少"
@@ -10298,7 +10531,7 @@
             "label": "5日"
           },
           "ma20": {
-            "value": 12.1,
+            "value": 12.0,
             "n": 20,
             "complete": true,
             "label": "20日"
@@ -10307,7 +10540,7 @@
           "thin_medium": false,
           "thin_note": null,
           "short_display": "今日 12 台 vs 5日均 12 台",
-          "medium_display": "5日均 12 台 vs 20日均 12.1 台",
+          "medium_display": "5日均 12 台 vs 20日均 12 台",
           "vs_ma5": "持平",
           "ma5_vs_ma20": "持平",
           "trend": "持平"
@@ -10373,7 +10606,7 @@
             "label": "5日"
           },
           "ma20": {
-            "value": 8.7,
+            "value": 8.6,
             "n": 20,
             "complete": true,
             "label": "20日"
@@ -10382,7 +10615,7 @@
           "thin_medium": false,
           "thin_note": null,
           "short_display": "今日 8 台 vs 5日均 8 台",
-          "medium_display": "5日均 8 台 vs 20日均 8.7 台",
+          "medium_display": "5日均 8 台 vs 20日均 8.6 台",
           "vs_ma5": "持平",
           "ma5_vs_ma20": "持平",
           "trend": "持平"
@@ -10445,45 +10678,45 @@
     "min_sold_ma5": 3,
     "thin_base": 3,
     "pressure_eq_band": 0.02,
-    "history_days": 43,
-    "flow_days": 42,
+    "history_days": 44,
+    "flow_days": 43,
     "history_start": "2026-11-10",
-    "history_end": "2026-12-22",
+    "history_end": "2026-12-23",
     "medium_available": true,
     "eligible_count": 0,
     "note": "動能比較以五日、二十日均線為基礎，只使用實際已有的每日資料，不會回補或推估缺日。短期動能＝（今日 − 5日平均）÷ 5日平均 × 100%；5日平均為 0 且今日也是 0 時記為 0%。中期動能＝（5日平均 − 20日平均）÷ 20日平均 × 100%；只有 20 日視窗的天數多於 5 日視窗時才計算，否則標示「資料不足」。下架增加為升溫（偏多）、減少為降溫；進車減少為供給緊縮（偏多），增加為供給增加（偏空）。動能分數＝（下架短期動能％ − 進車短期動能％）＋（供需比 − 1）× 100。下架動能越高、進車動能越低，分數越高（偏多）；供需比大於 1 也加分。車系排名依動能分數由高到低，且五日下架與進車平均都須至少 3 台；未滿 3 台不計算百分比與分數，改列台數並標示「樣本太少」（量少，僅供參考）。均線動向有持平門檻，達標後的分數使用實際百分比，不因持平門檻歸零。供需比＝五日下架平均 ÷ 五日進車平均；大於 1 代表去化快於進貨，小於 1 代表進貨快於去化，差距未滿 2% 標示為接近均衡。下架暫定為銷售（以下架計）。",
     "total": {
       "inventory": {
-        "today": 228,
+        "today": 226,
         "ma5": {
-          "value": 229.4,
+          "value": 228.8,
           "n": 5,
           "complete": true,
           "label": "5日"
         },
         "ma20": {
-          "value": 227.8,
+          "value": 228.2,
           "n": 20,
           "complete": true,
           "label": "20日"
         },
-        "short_pct": -0.6,
-        "medium_pct": 0.7,
+        "short_pct": -1.2,
+        "medium_pct": 0.3,
         "medium_available": true,
         "medium_label": null,
         "thin_short": false,
         "thin_medium": false,
         "thin_note": null,
-        "short_display": "今日 228 台 vs 5日均 229.4 台",
-        "medium_display": "5日均 229.4 台 vs 20日均 227.8 台",
-        "short_label": "持平",
+        "short_display": "今日 226 台 vs 5日均 228.8 台",
+        "medium_display": "5日均 228.8 台 vs 20日均 228.2 台",
+        "short_label": "庫存減少（偏多）",
         "medium_dir_label": "持平",
-        "trend": "持平"
+        "trend": "庫存減少（偏多）"
       },
       "arrived": {
-        "today": 0,
+        "today": 1,
         "ma5": {
-          "value": 0.2,
+          "value": 0.4,
           "n": 5,
           "complete": true,
           "label": "5日"
@@ -10501,22 +10734,22 @@
         "thin_short": true,
         "thin_medium": true,
         "thin_note": "量少，僅供參考",
-        "short_display": "今日 0 台 vs 5日均 0.2 台",
-        "medium_display": "5日均 0.2 台 vs 20日均 1.7 台",
+        "short_display": "今日 1 台 vs 5日均 0.4 台",
+        "medium_display": "5日均 0.4 台 vs 20日均 1.7 台",
         "short_label": "樣本太少",
         "medium_dir_label": "樣本太少",
         "trend": "樣本太少"
       },
       "gone": {
-        "today": 2,
+        "today": 3,
         "ma5": {
-          "value": 0.4,
+          "value": 1.0,
           "n": 5,
           "complete": true,
           "label": "5日"
         },
         "ma20": {
-          "value": 1.2,
+          "value": 1.3,
           "n": 20,
           "complete": true,
           "label": "20日"
@@ -10528,18 +10761,18 @@
         "thin_short": true,
         "thin_medium": true,
         "thin_note": "量少，僅供參考",
-        "short_display": "今日 2 台 vs 5日均 0.4 台",
-        "medium_display": "5日均 0.4 台 vs 20日均 1.2 台",
+        "short_display": "今日 3 台 vs 5日均 1 台",
+        "medium_display": "5日均 1 台 vs 20日均 1.3 台",
         "short_label": "樣本太少",
         "medium_dir_label": "樣本太少",
         "trend": "樣本太少"
       },
       "pressure": {
-        "sold_ma5": 0.4,
-        "arrived_ma5": 0.2,
+        "sold_ma5": 1.0,
+        "arrived_ma5": 0.4,
         "ratio": null,
         "label": "量少，僅供參考",
-        "display": "五日下架 0.4 台 vs 五日進貨 0.2 台",
+        "display": "五日下架 1 台 vs 五日進貨 0.4 台",
         "thin": true
       },
       "spread": null,
@@ -10562,20 +10795,20 @@
             "label": "5日"
           },
           "ma20": {
-            "value": 54.2,
+            "value": 54.1,
             "n": 20,
             "complete": true,
             "label": "20日"
           },
           "short_pct": 0.0,
-          "medium_pct": -2.2,
+          "medium_pct": -2.0,
           "medium_available": true,
           "medium_label": null,
           "thin_short": false,
           "thin_medium": false,
           "thin_note": null,
           "short_display": "今日 53 台 vs 5日均 53 台",
-          "medium_display": "5日均 53 台 vs 20日均 54.2 台",
+          "medium_display": "5日均 53 台 vs 20日均 54.1 台",
           "short_label": "持平",
           "medium_dir_label": "庫存減少（偏多）",
           "trend": "庫存減少（偏多）"
@@ -10752,36 +10985,36 @@
       },
       {
         "inventory": {
-          "today": 70,
+          "today": 69,
           "ma5": {
-            "value": 71.4,
+            "value": 71.0,
             "n": 5,
             "complete": true,
             "label": "5日"
           },
           "ma20": {
-            "value": 66.5,
+            "value": 67.3,
             "n": 20,
             "complete": true,
             "label": "20日"
           },
-          "short_pct": -2.0,
-          "medium_pct": 7.4,
+          "short_pct": -2.8,
+          "medium_pct": 5.5,
           "medium_available": true,
           "medium_label": null,
           "thin_short": false,
           "thin_medium": false,
           "thin_note": null,
-          "short_display": "今日 70 台 vs 5日均 71.4 台",
-          "medium_display": "5日均 71.4 台 vs 20日均 66.5 台",
+          "short_display": "今日 69 台 vs 5日均 71 台",
+          "medium_display": "5日均 71 台 vs 20日均 67.3 台",
           "short_label": "庫存減少（偏多）",
           "medium_dir_label": "庫存增加（偏空）",
           "trend": "短多長空"
         },
         "arrived": {
-          "today": 0,
+          "today": 1,
           "ma5": {
-            "value": 0.2,
+            "value": 0.4,
             "n": 5,
             "complete": true,
             "label": "5日"
@@ -10799,8 +11032,8 @@
           "thin_short": true,
           "thin_medium": true,
           "thin_note": "量少，僅供參考",
-          "short_display": "今日 0 台 vs 5日均 0.2 台",
-          "medium_display": "5日均 0.2 台 vs 20日均 1.4 台",
+          "short_display": "今日 1 台 vs 5日均 0.4 台",
+          "medium_display": "5日均 0.4 台 vs 20日均 1.4 台",
           "short_label": "樣本太少",
           "medium_dir_label": "樣本太少",
           "trend": "樣本太少"
@@ -10808,13 +11041,13 @@
         "gone": {
           "today": 2,
           "ma5": {
-            "value": 0.4,
+            "value": 0.8,
             "n": 5,
             "complete": true,
             "label": "5日"
           },
           "ma20": {
-            "value": 0.6,
+            "value": 0.7,
             "n": 20,
             "complete": true,
             "label": "20日"
@@ -10826,18 +11059,18 @@
           "thin_short": true,
           "thin_medium": true,
           "thin_note": "量少，僅供參考",
-          "short_display": "今日 2 台 vs 5日均 0.4 台",
-          "medium_display": "5日均 0.4 台 vs 20日均 0.6 台",
+          "short_display": "今日 2 台 vs 5日均 0.8 台",
+          "medium_display": "5日均 0.8 台 vs 20日均 0.7 台",
           "short_label": "樣本太少",
           "medium_dir_label": "樣本太少",
           "trend": "樣本太少"
         },
         "pressure": {
-          "sold_ma5": 0.4,
-          "arrived_ma5": 0.2,
+          "sold_ma5": 0.8,
+          "arrived_ma5": 0.4,
           "ratio": null,
           "label": "量少，僅供參考",
-          "display": "五日下架 0.4 台 vs 五日進貨 0.2 台",
+          "display": "五日下架 0.8 台 vs 五日進貨 0.4 台",
           "thin": true
         },
         "spread": null,
@@ -10851,28 +11084,28 @@
       },
       {
         "inventory": {
-          "today": 72,
+          "today": 71,
           "ma5": {
-            "value": 72.0,
+            "value": 71.8,
             "n": 5,
             "complete": true,
             "label": "5日"
           },
           "ma20": {
-            "value": 73.2,
+            "value": 73.1,
             "n": 20,
             "complete": true,
             "label": "20日"
           },
-          "short_pct": 0.0,
-          "medium_pct": -1.6,
+          "short_pct": -1.1,
+          "medium_pct": -1.8,
           "medium_available": true,
           "medium_label": null,
           "thin_short": false,
           "thin_medium": false,
           "thin_note": null,
-          "short_display": "今日 72 台 vs 5日均 72 台",
-          "medium_display": "5日均 72 台 vs 20日均 73.2 台",
+          "short_display": "今日 71 台 vs 5日均 71.8 台",
+          "medium_display": "5日均 71.8 台 vs 20日均 73.1 台",
           "short_label": "持平",
           "medium_dir_label": "庫存減少（偏多）",
           "trend": "庫存減少（偏多）"
@@ -10905,9 +11138,9 @@
           "trend": "樣本太少"
         },
         "gone": {
-          "today": 0,
+          "today": 1,
           "ma5": {
-            "value": 0.0,
+            "value": 0.2,
             "n": 5,
             "complete": true,
             "label": "5日"
@@ -10925,18 +11158,18 @@
           "thin_short": true,
           "thin_medium": true,
           "thin_note": "量少，僅供參考",
-          "short_display": "今日 0 台 vs 5日均 0 台",
-          "medium_display": "5日均 0 台 vs 20日均 0.2 台",
+          "short_display": "今日 1 台 vs 5日均 0.2 台",
+          "medium_display": "5日均 0.2 台 vs 20日均 0.2 台",
           "short_label": "樣本太少",
           "medium_dir_label": "樣本太少",
           "trend": "樣本太少"
         },
         "pressure": {
-          "sold_ma5": 0.0,
+          "sold_ma5": 0.2,
           "arrived_ma5": 0.0,
           "ratio": null,
           "label": "量少，僅供參考",
-          "display": "五日下架 0 台 vs 五日進貨 0 台",
+          "display": "五日下架 0.2 台 vs 五日進貨 0 台",
           "thin": true
         },
         "spread": null,
@@ -10958,20 +11191,20 @@
             "label": "5日"
           },
           "ma20": {
-            "value": 12.1,
+            "value": 12.0,
             "n": 20,
             "complete": true,
             "label": "20日"
           },
           "short_pct": 0.0,
-          "medium_pct": -0.8,
+          "medium_pct": 0.0,
           "medium_available": true,
           "medium_label": null,
           "thin_short": false,
           "thin_medium": false,
           "thin_note": null,
           "short_display": "今日 12 台 vs 5日均 12 台",
-          "medium_display": "5日均 12 台 vs 20日均 12.1 台",
+          "medium_display": "5日均 12 台 vs 20日均 12 台",
           "short_label": "持平",
           "medium_dir_label": "持平",
           "trend": "持平"
@@ -11057,20 +11290,20 @@
             "label": "5日"
           },
           "ma20": {
-            "value": 8.7,
+            "value": 8.6,
             "n": 20,
             "complete": true,
             "label": "20日"
           },
           "short_pct": 0.0,
-          "medium_pct": -8.0,
+          "medium_pct": -7.0,
           "medium_available": true,
           "medium_label": null,
           "thin_short": false,
           "thin_medium": false,
           "thin_note": null,
           "short_display": "今日 8 台 vs 5日均 8 台",
-          "medium_display": "5日均 8 台 vs 20日均 8.7 台",
+          "medium_display": "5日均 8 台 vs 20日均 8.6 台",
           "short_label": "持平",
           "medium_dir_label": "持平",
           "trend": "持平"
