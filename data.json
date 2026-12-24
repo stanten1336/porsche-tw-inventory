@@ -1,15 +1,15 @@
 {
-  "date": "2026-12-23",
-  "captured_at": "2026-12-23T09:18:39+08:00",
+  "date": "2026-12-24",
+  "captured_at": "2026-12-24T09:14:00+08:00",
   "source": "https://finder.porsche.com/tw/zh-TW?int_ref=globalnav&int_medium=link&int_id=inventory",
   "scope": "new",
   "source_search": "https://finder.porsche.com/tw/zh-TW/search?condition=new",
-  "total": 226,
+  "total": 230,
   "stats": {
-    "total": 226,
+    "total": 230,
     "national_by_model_line": {
+      "Cayenne": 73,
       "Macan": 71,
-      "Cayenne": 69,
       "718": 53,
       "911": 13,
       "Panamera": 12,
@@ -17,8 +17,8 @@
     },
     "national_by_variant": {
       "Macan Macan": 52,
+      "Cayenne Cayenne Coupé": 33,
       "718 718 Cayman GT4 RS": 31,
-      "Cayenne Cayenne Coupé": 28,
       "Cayenne Cayenne Coupé Electric": 20,
       "Macan Macan T": 14,
       "Cayenne Cayenne Coupé Black Edition": 13,
@@ -45,18 +45,17 @@
       "Cayenne Cayenne": 1,
       "Cayenne Cayenne E-Hybrid Coupé": 1,
       "Cayenne Cayenne GTS Coupé": 1,
-      "Cayenne Cayenne Turbo E-Hybrid Coupé": 1,
       "Macan Macan GTS": 1,
       "Taycan Taycan 4S": 1,
       "Taycan Taycan Turbo GT with Weissach Package": 1
     },
     "national_by_condition": {
-      "new": 226
+      "new": 230
     },
     "dealer_totals": {
-      "新北保時捷中心": 79,
+      "新北保時捷中心": 84,
       "台南保時捷中心": 49,
-      "高雄保時捷中心": 38,
+      "高雄保時捷中心": 37,
       "新竹保時捷中心": 23,
       "台中保時捷中心": 15,
       "台北保時捷中心": 15,
@@ -72,7 +71,7 @@
       "新北保時捷中心": {
         "911": 2,
         "718": 14,
-        "Cayenne": 17,
+        "Cayenne": 22,
         "Macan": 39,
         "Panamera": 5,
         "Taycan": 2
@@ -108,7 +107,7 @@
       },
       "高雄保時捷中心": {
         "718": 3,
-        "Cayenne": 26,
+        "Cayenne": 25,
         "Macan": 7,
         "Panamera": 2
       }
@@ -118,7 +117,7 @@
         "new": 15
       },
       "新北保時捷中心": {
-        "new": 79
+        "new": 84
       },
       "桃園保時捷中心": {
         "new": 7
@@ -133,7 +132,7 @@
         "new": 49
       },
       "高雄保時捷中心": {
-        "new": 38
+        "new": 37
       }
     },
     "model_line_by_condition": {
@@ -150,7 +149,7 @@
         "new": 12
       },
       "Cayenne": {
-        "new": 69
+        "new": 73
       },
       "Taycan": {
         "new": 8
@@ -191,9 +190,9 @@
           "share": 0.264151
         },
         "Cayenne": {
-          "count": 17,
-          "national": 69,
-          "share": 0.246377
+          "count": 22,
+          "national": 73,
+          "share": 0.30137
         },
         "Macan": {
           "count": 39,
@@ -224,8 +223,8 @@
         },
         "Cayenne": {
           "count": 1,
-          "national": 69,
-          "share": 0.014493
+          "national": 73,
+          "share": 0.013699
         },
         "Macan": {
           "count": 3,
@@ -246,8 +245,8 @@
         },
         "Cayenne": {
           "count": 3,
-          "national": 69,
-          "share": 0.043478
+          "national": 73,
+          "share": 0.041096
         },
         "Macan": {
           "count": 5,
@@ -278,8 +277,8 @@
         },
         "Cayenne": {
           "count": 5,
-          "national": 69,
-          "share": 0.072464
+          "national": 73,
+          "share": 0.068493
         },
         "Macan": {
           "count": 3,
@@ -305,8 +304,8 @@
         },
         "Cayenne": {
           "count": 17,
-          "national": 69,
-          "share": 0.246377
+          "national": 73,
+          "share": 0.232877
         },
         "Macan": {
           "count": 11,
@@ -331,9 +330,9 @@
           "share": 0.056604
         },
         "Cayenne": {
-          "count": 26,
-          "national": 69,
-          "share": 0.376812
+          "count": 25,
+          "national": 73,
+          "share": 0.342466
         },
         "Macan": {
           "count": 7,
@@ -373,33 +372,33 @@
       "新北保時捷中心": {
         "911": {
           "count": 2,
-          "dealer_total": 79,
-          "share": 0.025316
+          "dealer_total": 84,
+          "share": 0.02381
         },
         "718": {
           "count": 14,
-          "dealer_total": 79,
-          "share": 0.177215
+          "dealer_total": 84,
+          "share": 0.166667
         },
         "Cayenne": {
-          "count": 17,
-          "dealer_total": 79,
-          "share": 0.21519
+          "count": 22,
+          "dealer_total": 84,
+          "share": 0.261905
         },
         "Macan": {
           "count": 39,
-          "dealer_total": 79,
-          "share": 0.493671
+          "dealer_total": 84,
+          "share": 0.464286
         },
         "Panamera": {
           "count": 5,
-          "dealer_total": 79,
-          "share": 0.063291
+          "dealer_total": 84,
+          "share": 0.059524
         },
         "Taycan": {
           "count": 2,
-          "dealer_total": 79,
-          "share": 0.025316
+          "dealer_total": 84,
+          "share": 0.02381
         }
       },
       "桃園保時捷中心": {
@@ -518,78 +517,166 @@
       "高雄保時捷中心": {
         "718": {
           "count": 3,
-          "dealer_total": 38,
-          "share": 0.078947
+          "dealer_total": 37,
+          "share": 0.081081
         },
         "Cayenne": {
-          "count": 26,
-          "dealer_total": 38,
-          "share": 0.684211
+          "count": 25,
+          "dealer_total": 37,
+          "share": 0.675676
         },
         "Macan": {
           "count": 7,
-          "dealer_total": 38,
-          "share": 0.184211
+          "dealer_total": 37,
+          "share": 0.189189
         },
         "Panamera": {
           "count": 2,
-          "dealer_total": 38,
-          "share": 0.052632
+          "dealer_total": 37,
+          "share": 0.054054
         }
       }
     }
   },
   "changes": {
-    "compared_to": "2026-12-22",
-    "compared_to_captured_at": "2026-12-22T09:20:57+08:00",
-    "arrived_count": 1,
-    "gone_count": 3,
+    "compared_to": "2026-12-23",
+    "compared_to_captured_at": "2026-12-23T09:18:39+08:00",
+    "arrived_count": 8,
+    "gone_count": 4,
     "arrived": [
       {
-        "id": "5K4V89",
+        "id": "25NGWP",
         "condition": "new",
         "condition_label": "新車",
         "model_line": "Cayenne",
-        "model_variant": "Cayenne Coupé Black Edition",
-        "model_year": 2026,
-        "price_twd": 5008900,
-        "dealer_name": "台中保時捷中心",
-        "listing_url": "https://finder.porsche.com/tw/zh-TW/details/porsche-cayenne-coupe-black-edition-5K4V89"
+        "model_variant": "Cayenne Coupé",
+        "model_year": 2027,
+        "price_twd": 4430000,
+        "dealer_name": "新北保時捷中心",
+        "listing_url": "https://finder.porsche.com/tw/zh-TW/details/porsche-cayenne-coupe-25NGWP"
+      },
+      {
+        "id": "36POEV",
+        "condition": "new",
+        "condition_label": "新車",
+        "model_line": "Cayenne",
+        "model_variant": "Cayenne Coupé",
+        "model_year": 2027,
+        "price_twd": 4430000,
+        "dealer_name": "新北保時捷中心",
+        "listing_url": "https://finder.porsche.com/tw/zh-TW/details/porsche-cayenne-coupe-36POEV"
+      },
+      {
+        "id": "44DVD3",
+        "condition": "new",
+        "condition_label": "新車",
+        "model_line": "Cayenne",
+        "model_variant": "Cayenne Coupé",
+        "model_year": 2027,
+        "price_twd": 4519400,
+        "dealer_name": "新北保時捷中心",
+        "listing_url": "https://finder.porsche.com/tw/zh-TW/details/porsche-cayenne-coupe-44DVD3"
+      },
+      {
+        "id": "KPEW2D",
+        "condition": "new",
+        "condition_label": "新車",
+        "model_line": "Cayenne",
+        "model_variant": "Cayenne Coupé",
+        "model_year": 2027,
+        "price_twd": 4519400,
+        "dealer_name": "新北保時捷中心",
+        "listing_url": "https://finder.porsche.com/tw/zh-TW/details/porsche-cayenne-coupe-KPEW2D"
+      },
+      {
+        "id": "L8ZX7X",
+        "condition": "new",
+        "condition_label": "新車",
+        "model_line": "Cayenne",
+        "model_variant": "Cayenne Coupé",
+        "model_year": 2027,
+        "price_twd": 4430000,
+        "dealer_name": "新北保時捷中心",
+        "listing_url": "https://finder.porsche.com/tw/zh-TW/details/porsche-cayenne-coupe-L8ZX7X"
+      },
+      {
+        "id": "QV5NMW",
+        "condition": "new",
+        "condition_label": "新車",
+        "model_line": "Cayenne",
+        "model_variant": "Cayenne Coupé",
+        "model_year": 2027,
+        "price_twd": 4519400,
+        "dealer_name": "新北保時捷中心",
+        "listing_url": "https://finder.porsche.com/tw/zh-TW/details/porsche-cayenne-coupe-QV5NMW"
+      },
+      {
+        "id": "V9WQ09",
+        "condition": "new",
+        "condition_label": "新車",
+        "model_line": "Cayenne",
+        "model_variant": "Cayenne Coupé",
+        "model_year": 2027,
+        "price_twd": 4519400,
+        "dealer_name": "新北保時捷中心",
+        "listing_url": "https://finder.porsche.com/tw/zh-TW/details/porsche-cayenne-coupe-V9WQ09"
+      },
+      {
+        "id": "XZD50E",
+        "condition": "new",
+        "condition_label": "新車",
+        "model_line": "Cayenne",
+        "model_variant": "Cayenne Coupé",
+        "model_year": 2027,
+        "price_twd": 4430000,
+        "dealer_name": "新北保時捷中心",
+        "listing_url": "https://finder.porsche.com/tw/zh-TW/details/porsche-cayenne-coupe-XZD50E"
       }
     ],
     "gone": [
       {
-        "id": "NPGVEV",
+        "id": "707MO6",
         "condition": "new",
         "condition_label": "新車",
-        "model_line": "Macan",
-        "model_variant": "Macan",
+        "model_line": "Cayenne",
+        "model_variant": "Cayenne Coupé",
         "model_year": 2026,
-        "price_twd": 3508400,
-        "dealer_name": "高雄保時捷中心",
-        "listing_url": "https://finder.porsche.com/tw/zh-TW/details/porsche-macan-NPGVEV"
+        "price_twd": 4430000,
+        "dealer_name": "新北保時捷中心",
+        "listing_url": "https://finder.porsche.com/tw/zh-TW/details/porsche-cayenne-coupe-707MO6"
       },
       {
-        "id": "QVLRPW",
+        "id": "E68VVE",
+        "condition": "new",
+        "condition_label": "新車",
+        "model_line": "Cayenne",
+        "model_variant": "Cayenne Turbo E-Hybrid Coupé",
+        "model_year": 2025,
+        "price_twd": 9605000,
+        "dealer_name": "高雄保時捷中心",
+        "listing_url": "https://finder.porsche.com/tw/zh-TW/details/porsche-cayenne-turbo-ehybrid-coupe-E68VVE"
+      },
+      {
+        "id": "PVO26E",
+        "condition": "new",
+        "condition_label": "新車",
+        "model_line": "Cayenne",
+        "model_variant": "Cayenne Coupé",
+        "model_year": 2026,
+        "price_twd": 4430000,
+        "dealer_name": "新北保時捷中心",
+        "listing_url": "https://finder.porsche.com/tw/zh-TW/details/porsche-cayenne-coupe-PVO26E"
+      },
+      {
+        "id": "W32OLL",
         "condition": "new",
         "condition_label": "新車",
         "model_line": "Cayenne",
         "model_variant": "Cayenne Coupé",
         "model_year": 2026,
         "price_twd": 4519400,
-        "dealer_name": "台中保時捷中心",
-        "listing_url": "https://finder.porsche.com/tw/zh-TW/details/porsche-cayenne-coupe-QVLRPW"
-      },
-      {
-        "id": "V3KMLK",
-        "condition": "new",
-        "condition_label": "新車",
-        "model_line": "Cayenne",
-        "model_variant": "Cayenne Coupé",
-        "model_year": 2026,
-        "price_twd": 4643300,
-        "dealer_name": "台北保時捷中心",
-        "listing_url": "https://finder.porsche.com/tw/zh-TW/details/porsche-cayenne-coupe-V3KMLK"
+        "dealer_name": "新北保時捷中心",
+        "listing_url": "https://finder.porsche.com/tw/zh-TW/details/porsche-cayenne-coupe-W32OLL"
       }
     ],
     "gone_label": "銷售（以下架計）",
@@ -1043,6 +1130,32 @@
       "listing_url": "https://finder.porsche.com/tw/zh-TW/details/porsche-cayenne-coupe-25GMO2"
     },
     {
+      "id": "25NGWP",
+      "condition": "new",
+      "condition_label": "新車",
+      "model_line": "Cayenne",
+      "model_variant": "Cayenne Coupé",
+      "model_year": 2027,
+      "price_twd": 4430000,
+      "dealer_name": "新北保時捷中心",
+      "first_registration": null,
+      "mileage_km": 0,
+      "listing_url": "https://finder.porsche.com/tw/zh-TW/details/porsche-cayenne-coupe-25NGWP"
+    },
+    {
+      "id": "36POEV",
+      "condition": "new",
+      "condition_label": "新車",
+      "model_line": "Cayenne",
+      "model_variant": "Cayenne Coupé",
+      "model_year": 2027,
+      "price_twd": 4430000,
+      "dealer_name": "新北保時捷中心",
+      "first_registration": null,
+      "mileage_km": 0,
+      "listing_url": "https://finder.porsche.com/tw/zh-TW/details/porsche-cayenne-coupe-36POEV"
+    },
+    {
       "id": "36X7WM",
       "condition": "new",
       "condition_label": "新車",
@@ -1056,6 +1169,19 @@
       "listing_url": "https://finder.porsche.com/tw/zh-TW/details/porsche-cayenne-coupe-36X7WM"
     },
     {
+      "id": "44DVD3",
+      "condition": "new",
+      "condition_label": "新車",
+      "model_line": "Cayenne",
+      "model_variant": "Cayenne Coupé",
+      "model_year": 2027,
+      "price_twd": 4519400,
+      "dealer_name": "新北保時捷中心",
+      "first_registration": null,
+      "mileage_km": 0,
+      "listing_url": "https://finder.porsche.com/tw/zh-TW/details/porsche-cayenne-coupe-44DVD3"
+    },
+    {
       "id": "5KZOMM",
       "condition": "new",
       "condition_label": "新車",
@@ -1067,19 +1193,6 @@
       "first_registration": null,
       "mileage_km": 0,
       "listing_url": "https://finder.porsche.com/tw/zh-TW/details/porsche-cayenne-coupe-5KZOMM"
-    },
-    {
-      "id": "707MO6",
-      "condition": "new",
-      "condition_label": "新車",
-      "model_line": "Cayenne",
-      "model_variant": "Cayenne Coupé",
-      "model_year": 2026,
-      "price_twd": 4430000,
-      "dealer_name": "新北保時捷中心",
-      "first_registration": null,
-      "mileage_km": 0,
-      "listing_url": "https://finder.porsche.com/tw/zh-TW/details/porsche-cayenne-coupe-707MO6"
     },
     {
       "id": "8OW8DL",
@@ -1160,6 +1273,19 @@
       "listing_url": "https://finder.porsche.com/tw/zh-TW/details/porsche-cayenne-coupe-G79NWN"
     },
     {
+      "id": "KPEW2D",
+      "condition": "new",
+      "condition_label": "新車",
+      "model_line": "Cayenne",
+      "model_variant": "Cayenne Coupé",
+      "model_year": 2027,
+      "price_twd": 4519400,
+      "dealer_name": "新北保時捷中心",
+      "first_registration": null,
+      "mileage_km": 0,
+      "listing_url": "https://finder.porsche.com/tw/zh-TW/details/porsche-cayenne-coupe-KPEW2D"
+    },
+    {
       "id": "L84QW6",
       "condition": "new",
       "condition_label": "新車",
@@ -1171,6 +1297,19 @@
       "first_registration": null,
       "mileage_km": 0,
       "listing_url": "https://finder.porsche.com/tw/zh-TW/details/porsche-cayenne-coupe-L84QW6"
+    },
+    {
+      "id": "L8ZX7X",
+      "condition": "new",
+      "condition_label": "新車",
+      "model_line": "Cayenne",
+      "model_variant": "Cayenne Coupé",
+      "model_year": 2027,
+      "price_twd": 4430000,
+      "dealer_name": "新北保時捷中心",
+      "first_registration": null,
+      "mileage_km": 0,
+      "listing_url": "https://finder.porsche.com/tw/zh-TW/details/porsche-cayenne-coupe-L8ZX7X"
     },
     {
       "id": "NP7Z6P",
@@ -1186,19 +1325,6 @@
       "listing_url": "https://finder.porsche.com/tw/zh-TW/details/porsche-cayenne-coupe-NP7Z6P"
     },
     {
-      "id": "PVO26E",
-      "condition": "new",
-      "condition_label": "新車",
-      "model_line": "Cayenne",
-      "model_variant": "Cayenne Coupé",
-      "model_year": 2026,
-      "price_twd": 4430000,
-      "dealer_name": "新北保時捷中心",
-      "first_registration": null,
-      "mileage_km": 0,
-      "listing_url": "https://finder.porsche.com/tw/zh-TW/details/porsche-cayenne-coupe-PVO26E"
-    },
-    {
       "id": "QV25X2",
       "condition": "new",
       "condition_label": "新車",
@@ -1212,17 +1338,43 @@
       "listing_url": "https://finder.porsche.com/tw/zh-TW/details/porsche-cayenne-coupe-QV25X2"
     },
     {
-      "id": "W32OLL",
+      "id": "QV5NMW",
       "condition": "new",
       "condition_label": "新車",
       "model_line": "Cayenne",
       "model_variant": "Cayenne Coupé",
-      "model_year": 2026,
+      "model_year": 2027,
       "price_twd": 4519400,
       "dealer_name": "新北保時捷中心",
       "first_registration": null,
       "mileage_km": 0,
-      "listing_url": "https://finder.porsche.com/tw/zh-TW/details/porsche-cayenne-coupe-W32OLL"
+      "listing_url": "https://finder.porsche.com/tw/zh-TW/details/porsche-cayenne-coupe-QV5NMW"
+    },
+    {
+      "id": "V9WQ09",
+      "condition": "new",
+      "condition_label": "新車",
+      "model_line": "Cayenne",
+      "model_variant": "Cayenne Coupé",
+      "model_year": 2027,
+      "price_twd": 4519400,
+      "dealer_name": "新北保時捷中心",
+      "first_registration": null,
+      "mileage_km": 0,
+      "listing_url": "https://finder.porsche.com/tw/zh-TW/details/porsche-cayenne-coupe-V9WQ09"
+    },
+    {
+      "id": "XZD50E",
+      "condition": "new",
+      "condition_label": "新車",
+      "model_line": "Cayenne",
+      "model_variant": "Cayenne Coupé",
+      "model_year": 2027,
+      "price_twd": 4430000,
+      "dealer_name": "新北保時捷中心",
+      "first_registration": null,
+      "mileage_km": 0,
+      "listing_url": "https://finder.porsche.com/tw/zh-TW/details/porsche-cayenne-coupe-XZD50E"
     },
     {
       "id": "XZOD9G",
@@ -3435,19 +3587,6 @@
       "listing_url": "https://finder.porsche.com/tw/zh-TW/details/porsche-cayenne-coupe-electric-Z5WGR2"
     },
     {
-      "id": "E68VVE",
-      "condition": "new",
-      "condition_label": "新車",
-      "model_line": "Cayenne",
-      "model_variant": "Cayenne Turbo E-Hybrid Coupé",
-      "model_year": 2025,
-      "price_twd": 9605000,
-      "dealer_name": "高雄保時捷中心",
-      "first_registration": null,
-      "mileage_km": 0,
-      "listing_url": "https://finder.porsche.com/tw/zh-TW/details/porsche-cayenne-turbo-ehybrid-coupe-E68VVE"
-    },
-    {
       "id": "0OL04D",
       "condition": "new",
       "condition_label": "新車",
@@ -3570,11 +3709,11 @@
       5,
       20
     ],
-    "history_days": 44,
-    "stock_days": 44,
-    "flow_days": 43,
+    "history_days": 45,
+    "stock_days": 45,
+    "flow_days": 44,
     "history_start": "2026-11-10",
-    "history_end": "2026-12-23",
+    "history_end": "2026-12-24",
     "threshold_stock": 0.01,
     "threshold_flow": 0.1,
     "min_abs_stock": 1,
@@ -3582,8 +3721,8 @@
     "note": "5日、20日平均只使用實際已有的每日資料，不會回補或推估缺日。視窗未滿期時，以目前天數計算並標示，例如「20日（目前僅7天資料）」。進車／下架平均不含沒有前日可比的第一天。庫存較均線差距未滿 1 台或未滿 1%、進車／下架差距未滿 10% 時標示為持平。下架（銷售以下架計）高於均線為升溫、低於為降溫；進車減少為供給緊縮（偏多），增加為供給增加（偏空）；庫存減少為庫存減少（偏多），增加為庫存增加（偏空）。五日或二十日平均未滿 3 台時，不顯示百分比與升溫／偏多等動向，改列台數並標示「樣本太少」（量少，僅供參考）。下架暫定為銷售（以下架計）。",
     "total": {
       "inventory": {
-        "today": 226,
-        "change": -2,
+        "today": 230,
+        "change": 4,
         "ma5": {
           "value": 228.8,
           "n": 5,
@@ -3591,7 +3730,7 @@
           "label": "5日"
         },
         "ma20": {
-          "value": 228.2,
+          "value": 228.9,
           "n": 20,
           "complete": true,
           "label": "20日"
@@ -3599,23 +3738,23 @@
         "thin_short": false,
         "thin_medium": false,
         "thin_note": null,
-        "short_display": "今日 226 台 vs 5日均 228.8 台",
-        "medium_display": "5日均 228.8 台 vs 20日均 228.2 台",
-        "vs_ma5": "庫存減少（偏多）",
+        "short_display": "今日 230 台 vs 5日均 228.8 台",
+        "medium_display": "5日均 228.8 台 vs 20日均 228.9 台",
+        "vs_ma5": "持平",
         "ma5_vs_ma20": "持平",
-        "trend": "庫存減少（偏多）"
+        "trend": "持平"
       },
       "arrived": {
-        "today": 1,
+        "today": 8,
         "change": null,
         "ma5": {
-          "value": 0.4,
+          "value": 1.8,
           "n": 5,
           "complete": true,
           "label": "5日"
         },
         "ma20": {
-          "value": 1.7,
+          "value": 2.1,
           "n": 20,
           "complete": true,
           "label": "20日"
@@ -3623,23 +3762,23 @@
         "thin_short": true,
         "thin_medium": true,
         "thin_note": "量少，僅供參考",
-        "short_display": "今日 1 台 vs 5日均 0.4 台",
-        "medium_display": "5日均 0.4 台 vs 20日均 1.7 台",
+        "short_display": "今日 8 台 vs 5日均 1.8 台",
+        "medium_display": "5日均 1.8 台 vs 20日均 2.1 台",
         "vs_ma5": "樣本太少",
         "ma5_vs_ma20": "樣本太少",
         "trend": "樣本太少"
       },
       "gone": {
-        "today": 3,
+        "today": 4,
         "change": null,
         "ma5": {
-          "value": 1.0,
+          "value": 1.8,
           "n": 5,
           "complete": true,
           "label": "5日"
         },
         "ma20": {
-          "value": 1.3,
+          "value": 1.4,
           "n": 20,
           "complete": true,
           "label": "20日"
@@ -3647,8 +3786,8 @@
         "thin_short": true,
         "thin_medium": true,
         "thin_note": "量少，僅供參考",
-        "short_display": "今日 3 台 vs 5日均 1 台",
-        "medium_display": "5日均 1 台 vs 20日均 1.3 台",
+        "short_display": "今日 4 台 vs 5日均 1.8 台",
+        "medium_display": "5日均 1.8 台 vs 20日均 1.4 台",
         "vs_ma5": "樣本太少",
         "ma5_vs_ma20": "樣本太少",
         "trend": "樣本太少"
@@ -3742,7 +3881,7 @@
             "label": "5日"
           },
           "ma20": {
-            "value": 54.1,
+            "value": 54.0,
             "n": 20,
             "complete": true,
             "label": "20日"
@@ -3751,7 +3890,7 @@
           "thin_medium": false,
           "thin_note": null,
           "short_display": "今日 53 台 vs 5日均 53 台",
-          "medium_display": "5日均 53 台 vs 20日均 54.1 台",
+          "medium_display": "5日均 53 台 vs 20日均 54 台",
           "vs_ma5": "持平",
           "ma5_vs_ma20": "庫存減少（偏多）",
           "trend": "庫存減少（偏多）"
@@ -3808,16 +3947,16 @@
       {
         "line": "Cayenne",
         "inventory": {
-          "today": 69,
-          "change": -1,
+          "today": 73,
+          "change": 4,
           "ma5": {
-            "value": 71.0,
+            "value": 71.2,
             "n": 5,
             "complete": true,
             "label": "5日"
           },
           "ma20": {
-            "value": 67.3,
+            "value": 68.2,
             "n": 20,
             "complete": true,
             "label": "20日"
@@ -3825,23 +3964,23 @@
           "thin_short": false,
           "thin_medium": false,
           "thin_note": null,
-          "short_display": "今日 69 台 vs 5日均 71 台",
-          "medium_display": "5日均 71 台 vs 20日均 67.3 台",
-          "vs_ma5": "庫存減少（偏多）",
+          "short_display": "今日 73 台 vs 5日均 71.2 台",
+          "medium_display": "5日均 71.2 台 vs 20日均 68.2 台",
+          "vs_ma5": "庫存增加（偏空）",
           "ma5_vs_ma20": "庫存增加（偏空）",
-          "trend": "短多長空"
+          "trend": "庫存增加（偏空）"
         },
         "arrived": {
-          "today": 1,
+          "today": 8,
           "change": null,
           "ma5": {
-            "value": 0.4,
+            "value": 1.8,
             "n": 5,
             "complete": true,
             "label": "5日"
           },
           "ma20": {
-            "value": 1.4,
+            "value": 1.9,
             "n": 20,
             "complete": true,
             "label": "20日"
@@ -3849,23 +3988,23 @@
           "thin_short": true,
           "thin_medium": true,
           "thin_note": "量少，僅供參考",
-          "short_display": "今日 1 台 vs 5日均 0.4 台",
-          "medium_display": "5日均 0.4 台 vs 20日均 1.4 台",
+          "short_display": "今日 8 台 vs 5日均 1.8 台",
+          "medium_display": "5日均 1.8 台 vs 20日均 1.9 台",
           "vs_ma5": "樣本太少",
           "ma5_vs_ma20": "樣本太少",
           "trend": "樣本太少"
         },
         "gone": {
-          "today": 2,
+          "today": 4,
           "change": null,
           "ma5": {
-            "value": 0.8,
+            "value": 1.6,
             "n": 5,
             "complete": true,
             "label": "5日"
           },
           "ma20": {
-            "value": 0.7,
+            "value": 0.9,
             "n": 20,
             "complete": true,
             "label": "20日"
@@ -3873,8 +4012,8 @@
           "thin_short": true,
           "thin_medium": true,
           "thin_note": "量少，僅供參考",
-          "short_display": "今日 2 台 vs 5日均 0.8 台",
-          "medium_display": "5日均 0.8 台 vs 20日均 0.7 台",
+          "short_display": "今日 4 台 vs 5日均 1.6 台",
+          "medium_display": "5日均 1.6 台 vs 20日均 0.9 台",
           "vs_ma5": "樣本太少",
           "ma5_vs_ma20": "樣本太少",
           "trend": "樣本太少"
@@ -3884,15 +4023,15 @@
         "line": "Macan",
         "inventory": {
           "today": 71,
-          "change": -1,
+          "change": 0,
           "ma5": {
-            "value": 71.8,
+            "value": 71.6,
             "n": 5,
             "complete": true,
             "label": "5日"
           },
           "ma20": {
-            "value": 73.1,
+            "value": 73.0,
             "n": 20,
             "complete": true,
             "label": "20日"
@@ -3900,8 +4039,8 @@
           "thin_short": false,
           "thin_medium": false,
           "thin_note": null,
-          "short_display": "今日 71 台 vs 5日均 71.8 台",
-          "medium_display": "5日均 71.8 台 vs 20日均 73.1 台",
+          "short_display": "今日 71 台 vs 5日均 71.6 台",
+          "medium_display": "5日均 71.6 台 vs 20日均 73 台",
           "vs_ma5": "持平",
           "ma5_vs_ma20": "庫存減少（偏多）",
           "trend": "庫存減少（偏多）"
@@ -3931,7 +4070,7 @@
           "trend": "樣本太少"
         },
         "gone": {
-          "today": 1,
+          "today": 0,
           "change": null,
           "ma5": {
             "value": 0.2,
@@ -3948,7 +4087,7 @@
           "thin_short": true,
           "thin_medium": true,
           "thin_note": "量少，僅供參考",
-          "short_display": "今日 1 台 vs 5日均 0.2 台",
+          "short_display": "今日 0 台 vs 5日均 0.2 台",
           "medium_display": "5日均 0.2 台 vs 20日均 0.2 台",
           "vs_ma5": "樣本太少",
           "ma5_vs_ma20": "樣本太少",
@@ -4015,7 +4154,7 @@
             "label": "5日"
           },
           "ma20": {
-            "value": 0.1,
+            "value": 0.0,
             "n": 20,
             "complete": true,
             "label": "20日"
@@ -4024,7 +4163,7 @@
           "thin_medium": true,
           "thin_note": "量少，僅供參考",
           "short_display": "今日 0 台 vs 5日均 0 台",
-          "medium_display": "5日均 0 台 vs 20日均 0.1 台",
+          "medium_display": "5日均 0 台 vs 20日均 0 台",
           "vs_ma5": "樣本太少",
           "ma5_vs_ma20": "樣本太少",
           "trend": "樣本太少"
@@ -4042,7 +4181,7 @@
             "label": "5日"
           },
           "ma20": {
-            "value": 8.6,
+            "value": 8.5,
             "n": 20,
             "complete": true,
             "label": "20日"
@@ -4051,7 +4190,7 @@
           "thin_medium": false,
           "thin_note": null,
           "short_display": "今日 8 台 vs 5日均 8 台",
-          "medium_display": "5日均 8 台 vs 20日均 8.6 台",
+          "medium_display": "5日均 8 台 vs 20日均 8.5 台",
           "vs_ma5": "持平",
           "ma5_vs_ma20": "持平",
           "trend": "持平"
@@ -4114,16 +4253,16 @@
     "min_sold_ma5": 3,
     "thin_base": 3,
     "pressure_eq_band": 0.02,
-    "history_days": 44,
-    "flow_days": 43,
+    "history_days": 45,
+    "flow_days": 44,
     "history_start": "2026-11-10",
-    "history_end": "2026-12-23",
+    "history_end": "2026-12-24",
     "medium_available": true,
     "eligible_count": 0,
     "note": "動能比較以五日、二十日均線為基礎，只使用實際已有的每日資料，不會回補或推估缺日。短期動能＝（今日 − 5日平均）÷ 5日平均 × 100%；5日平均為 0 且今日也是 0 時記為 0%。中期動能＝（5日平均 − 20日平均）÷ 20日平均 × 100%；只有 20 日視窗的天數多於 5 日視窗時才計算，否則標示「資料不足」。下架增加為升溫（偏多）、減少為降溫；進車減少為供給緊縮（偏多），增加為供給增加（偏空）。動能分數＝（下架短期動能％ − 進車短期動能％）＋（供需比 − 1）× 100。下架動能越高、進車動能越低，分數越高（偏多）；供需比大於 1 也加分。車系排名依動能分數由高到低，且五日下架與進車平均都須至少 3 台；未滿 3 台不計算百分比與分數，改列台數並標示「樣本太少」（量少，僅供參考）。均線動向有持平門檻，達標後的分數使用實際百分比，不因持平門檻歸零。供需比＝五日下架平均 ÷ 五日進車平均；大於 1 代表去化快於進貨，小於 1 代表進貨快於去化，差距未滿 2% 標示為接近均衡。下架暫定為銷售（以下架計）。",
     "total": {
       "inventory": {
-        "today": 226,
+        "today": 230,
         "ma5": {
           "value": 228.8,
           "n": 5,
@@ -4131,34 +4270,34 @@
           "label": "5日"
         },
         "ma20": {
-          "value": 228.2,
+          "value": 228.9,
           "n": 20,
           "complete": true,
           "label": "20日"
         },
-        "short_pct": -1.2,
-        "medium_pct": 0.3,
+        "short_pct": 0.5,
+        "medium_pct": -0.0,
         "medium_available": true,
         "medium_label": null,
         "thin_short": false,
         "thin_medium": false,
         "thin_note": null,
-        "short_display": "今日 226 台 vs 5日均 228.8 台",
-        "medium_display": "5日均 228.8 台 vs 20日均 228.2 台",
-        "short_label": "庫存減少（偏多）",
+        "short_display": "今日 230 台 vs 5日均 228.8 台",
+        "medium_display": "5日均 228.8 台 vs 20日均 228.9 台",
+        "short_label": "持平",
         "medium_dir_label": "持平",
-        "trend": "庫存減少（偏多）"
+        "trend": "持平"
       },
       "arrived": {
-        "today": 1,
+        "today": 8,
         "ma5": {
-          "value": 0.4,
+          "value": 1.8,
           "n": 5,
           "complete": true,
           "label": "5日"
         },
         "ma20": {
-          "value": 1.7,
+          "value": 2.1,
           "n": 20,
           "complete": true,
           "label": "20日"
@@ -4170,22 +4309,22 @@
         "thin_short": true,
         "thin_medium": true,
         "thin_note": "量少，僅供參考",
-        "short_display": "今日 1 台 vs 5日均 0.4 台",
-        "medium_display": "5日均 0.4 台 vs 20日均 1.7 台",
+        "short_display": "今日 8 台 vs 5日均 1.8 台",
+        "medium_display": "5日均 1.8 台 vs 20日均 2.1 台",
         "short_label": "樣本太少",
         "medium_dir_label": "樣本太少",
         "trend": "樣本太少"
       },
       "gone": {
-        "today": 3,
+        "today": 4,
         "ma5": {
-          "value": 1.0,
+          "value": 1.8,
           "n": 5,
           "complete": true,
           "label": "5日"
         },
         "ma20": {
-          "value": 1.3,
+          "value": 1.4,
           "n": 20,
           "complete": true,
           "label": "20日"
@@ -4197,18 +4336,18 @@
         "thin_short": true,
         "thin_medium": true,
         "thin_note": "量少，僅供參考",
-        "short_display": "今日 3 台 vs 5日均 1 台",
-        "medium_display": "5日均 1 台 vs 20日均 1.3 台",
+        "short_display": "今日 4 台 vs 5日均 1.8 台",
+        "medium_display": "5日均 1.8 台 vs 20日均 1.4 台",
         "short_label": "樣本太少",
         "medium_dir_label": "樣本太少",
         "trend": "樣本太少"
       },
       "pressure": {
-        "sold_ma5": 1.0,
-        "arrived_ma5": 0.4,
+        "sold_ma5": 1.8,
+        "arrived_ma5": 1.8,
         "ratio": null,
         "label": "量少，僅供參考",
-        "display": "五日下架 1 台 vs 五日進貨 0.4 台",
+        "display": "五日下架 1.8 台 vs 五日進貨 1.8 台",
         "thin": true
       },
       "spread": null,
@@ -4231,20 +4370,20 @@
             "label": "5日"
           },
           "ma20": {
-            "value": 54.1,
+            "value": 54.0,
             "n": 20,
             "complete": true,
             "label": "20日"
           },
           "short_pct": 0.0,
-          "medium_pct": -2.0,
+          "medium_pct": -1.9,
           "medium_available": true,
           "medium_label": null,
           "thin_short": false,
           "thin_medium": false,
           "thin_note": null,
           "short_display": "今日 53 台 vs 5日均 53 台",
-          "medium_display": "5日均 53 台 vs 20日均 54.1 台",
+          "medium_display": "5日均 53 台 vs 20日均 54 台",
           "short_label": "持平",
           "medium_dir_label": "庫存減少（偏多）",
           "trend": "庫存減少（偏多）"
@@ -4421,42 +4560,42 @@
       },
       {
         "inventory": {
-          "today": 69,
+          "today": 73,
           "ma5": {
-            "value": 71.0,
+            "value": 71.2,
             "n": 5,
             "complete": true,
             "label": "5日"
           },
           "ma20": {
-            "value": 67.3,
+            "value": 68.2,
             "n": 20,
             "complete": true,
             "label": "20日"
           },
-          "short_pct": -2.8,
-          "medium_pct": 5.5,
+          "short_pct": 2.5,
+          "medium_pct": 4.4,
           "medium_available": true,
           "medium_label": null,
           "thin_short": false,
           "thin_medium": false,
           "thin_note": null,
-          "short_display": "今日 69 台 vs 5日均 71 台",
-          "medium_display": "5日均 71 台 vs 20日均 67.3 台",
-          "short_label": "庫存減少（偏多）",
+          "short_display": "今日 73 台 vs 5日均 71.2 台",
+          "medium_display": "5日均 71.2 台 vs 20日均 68.2 台",
+          "short_label": "庫存增加（偏空）",
           "medium_dir_label": "庫存增加（偏空）",
-          "trend": "短多長空"
+          "trend": "庫存增加（偏空）"
         },
         "arrived": {
-          "today": 1,
+          "today": 8,
           "ma5": {
-            "value": 0.4,
+            "value": 1.8,
             "n": 5,
             "complete": true,
             "label": "5日"
           },
           "ma20": {
-            "value": 1.4,
+            "value": 1.9,
             "n": 20,
             "complete": true,
             "label": "20日"
@@ -4468,22 +4607,22 @@
           "thin_short": true,
           "thin_medium": true,
           "thin_note": "量少，僅供參考",
-          "short_display": "今日 1 台 vs 5日均 0.4 台",
-          "medium_display": "5日均 0.4 台 vs 20日均 1.4 台",
+          "short_display": "今日 8 台 vs 5日均 1.8 台",
+          "medium_display": "5日均 1.8 台 vs 20日均 1.9 台",
           "short_label": "樣本太少",
           "medium_dir_label": "樣本太少",
           "trend": "樣本太少"
         },
         "gone": {
-          "today": 2,
+          "today": 4,
           "ma5": {
-            "value": 0.8,
+            "value": 1.6,
             "n": 5,
             "complete": true,
             "label": "5日"
           },
           "ma20": {
-            "value": 0.7,
+            "value": 0.9,
             "n": 20,
             "complete": true,
             "label": "20日"
@@ -4495,18 +4634,18 @@
           "thin_short": true,
           "thin_medium": true,
           "thin_note": "量少，僅供參考",
-          "short_display": "今日 2 台 vs 5日均 0.8 台",
-          "medium_display": "5日均 0.8 台 vs 20日均 0.7 台",
+          "short_display": "今日 4 台 vs 5日均 1.6 台",
+          "medium_display": "5日均 1.6 台 vs 20日均 0.9 台",
           "short_label": "樣本太少",
           "medium_dir_label": "樣本太少",
           "trend": "樣本太少"
         },
         "pressure": {
-          "sold_ma5": 0.8,
-          "arrived_ma5": 0.4,
+          "sold_ma5": 1.6,
+          "arrived_ma5": 1.8,
           "ratio": null,
           "label": "量少，僅供參考",
-          "display": "五日下架 0.8 台 vs 五日進貨 0.4 台",
+          "display": "五日下架 1.6 台 vs 五日進貨 1.8 台",
           "thin": true
         },
         "spread": null,
@@ -4522,26 +4661,26 @@
         "inventory": {
           "today": 71,
           "ma5": {
-            "value": 71.8,
+            "value": 71.6,
             "n": 5,
             "complete": true,
             "label": "5日"
           },
           "ma20": {
-            "value": 73.1,
+            "value": 73.0,
             "n": 20,
             "complete": true,
             "label": "20日"
           },
-          "short_pct": -1.1,
-          "medium_pct": -1.8,
+          "short_pct": -0.8,
+          "medium_pct": -1.9,
           "medium_available": true,
           "medium_label": null,
           "thin_short": false,
           "thin_medium": false,
           "thin_note": null,
-          "short_display": "今日 71 台 vs 5日均 71.8 台",
-          "medium_display": "5日均 71.8 台 vs 20日均 73.1 台",
+          "short_display": "今日 71 台 vs 5日均 71.6 台",
+          "medium_display": "5日均 71.6 台 vs 20日均 73 台",
           "short_label": "持平",
           "medium_dir_label": "庫存減少（偏多）",
           "trend": "庫存減少（偏多）"
@@ -4574,7 +4713,7 @@
           "trend": "樣本太少"
         },
         "gone": {
-          "today": 1,
+          "today": 0,
           "ma5": {
             "value": 0.2,
             "n": 5,
@@ -4594,7 +4733,7 @@
           "thin_short": true,
           "thin_medium": true,
           "thin_note": "量少，僅供參考",
-          "short_display": "今日 1 台 vs 5日均 0.2 台",
+          "short_display": "今日 0 台 vs 5日均 0.2 台",
           "medium_display": "5日均 0.2 台 vs 20日均 0.2 台",
           "short_label": "樣本太少",
           "medium_dir_label": "樣本太少",
@@ -4681,7 +4820,7 @@
             "label": "5日"
           },
           "ma20": {
-            "value": 0.1,
+            "value": 0.0,
             "n": 20,
             "complete": true,
             "label": "20日"
@@ -4694,7 +4833,7 @@
           "thin_medium": true,
           "thin_note": "量少，僅供參考",
           "short_display": "今日 0 台 vs 5日均 0 台",
-          "medium_display": "5日均 0 台 vs 20日均 0.1 台",
+          "medium_display": "5日均 0 台 vs 20日均 0 台",
           "short_label": "樣本太少",
           "medium_dir_label": "樣本太少",
           "trend": "樣本太少"
@@ -4726,20 +4865,20 @@
             "label": "5日"
           },
           "ma20": {
-            "value": 8.6,
+            "value": 8.5,
             "n": 20,
             "complete": true,
             "label": "20日"
           },
           "short_pct": 0.0,
-          "medium_pct": -7.0,
+          "medium_pct": -5.9,
           "medium_available": true,
           "medium_label": null,
           "thin_short": false,
           "thin_medium": false,
           "thin_note": null,
           "short_display": "今日 8 台 vs 5日均 8 台",
-          "medium_display": "5日均 8 台 vs 20日均 8.6 台",
+          "medium_display": "5日均 8 台 vs 20日均 8.5 台",
           "short_label": "持平",
           "medium_dir_label": "持平",
           "trend": "持平"
